@@ -1,6 +1,6 @@
 # BullDocc · Generadores QA
 
-28 generadores de datos y archivos para pruebas QA, reunidos en un HTML autocontenido.
+29 generadores de datos y archivos para pruebas QA, reunidos en un HTML autocontenido.
 
 ## Descargar y utilizar
 

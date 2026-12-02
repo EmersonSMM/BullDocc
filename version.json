@@ -1,8 +1,8 @@
 {
-  "version": "1.2.8",
+  "version": "1.2.9",
   "repositorio": "EmersonSMM/BullDocc",
   "download_url": "https://raw.githubusercontent.com/EmersonSMM/BullDocc/main/index_completo.html",
-  "bytes": 1807791,
-  "sha256": "b87a65ac80882574dd8dbb9e21e7fb6ff7792b72ef259ff4ccddd11706085053",
-  "notas": "Corrige pagos y rebajas parciales: cubre trabajadores completos y deja el resto pendiente, ajustando detalles y cabeceras. Rechaza parciales con menos de dos trabajadores por folio (incluidos CP_009 y CP12); MIXTO DNPA exige dos folios. IPS DNPA BETA conserva solo rebaja TOTAL por su folio individual. Añade revisión QA de nominal completo por trabajador."
+  "bytes": 1845179,
+  "sha256": "8c56ea90b154777be46b7a978db7a53e52e0a8d002f60df54a25b46e9057417f",
+  "notas": "Agrega módulo End-to-End de Mora Presunta (tipo_deuda=10) + Pagos + MOVPER organizado por fases (FASE_1_DEUDA, FASE_2_PAGOS, FASE_3_MOVPER) y corrige reglas QA en Ciclo Completo AFP (propagación de tipo_deuda 10/07/01 a PAGO campo 23, tipo_rebaja 01/03 sincronizado en PAGO y PAGODET, RUT/DV pagador y representante legal Módulo 11, y folioPago en campos 5 y 25)."
 }
